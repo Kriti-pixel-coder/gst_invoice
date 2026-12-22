@@ -1,0 +1,100 @@
+{
+  "id": "INV-0034",
+  "file": "INV-0034.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Reddy Print Works LLP",
+    "supplier_gstin": "03VPRFR2705I1ZR",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "2526-0292",
+    "invoice_date": "2025-09-09",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "50208.05",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "8339.68",
+    "cess_total": "0.00",
+    "round_off": "0.27",
+    "invoice_total": "58548",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "44",
+        "unit": "REAM",
+        "rate": "264.31",
+        "discount": "0.00",
+        "taxable_value": "11629.64",
+        "tax_rate_percent": "12",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "1395.56"
+      },
+      {
+        "line_no": 2,
+        "description": "Printer toner cartridge",
+        "hsn_sac": "8443",
+        "quantity": "10",
+        "unit": "NOS",
+        "rate": "3877.61",
+        "discount": "3877.61",
+        "taxable_value": "34898.49",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "6281.73"
+      },
+      {
+        "line_no": 3,
+        "description": "Printing and branding services",
+        "hsn_sac": "9989",
+        "quantity": "1",
+        "unit": "NOS",
+        "rate": "4088.80",
+        "discount": "408.88",
+        "taxable_value": "3679.92",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "662.39"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

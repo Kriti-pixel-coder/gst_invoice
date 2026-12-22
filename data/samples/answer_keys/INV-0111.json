@@ -1,0 +1,96 @@
+{
+  "id": "INV-0111",
+  "file": "INV-0111.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Verma Packaging",
+    "supplier_gstin": "33UOEPV4339E1ZE",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "SI/26-27/207",
+    "invoice_date": "2026-08-04",
+    "place_of_supply": "06",
+    "reverse_charge": "No",
+    "taxable_total": "63503.32",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "9026.37",
+    "cess_total": "0.00",
+    "round_off": "0.31",
+    "invoice_total": "72530",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Ball pens, box of 50",
+        "hsn_sac": "9608",
+        "quantity": "50",
+        "unit": "BOX",
+        "rate": "377.43",
+        "discount": "377.43",
+        "taxable_value": "18494.07",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "924.70"
+      },
+      {
+        "line_no": 2,
+        "description": "Ball bearing set 6204",
+        "hsn_sac": "8482",
+        "quantity": "46",
+        "unit": "SET",
+        "rate": "1029.96",
+        "discount": "2368.91",
+        "taxable_value": "45009.25",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "8101.67"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "PLACE_OF_SUPPLY_MISMATCH",
+      "field": "place_of_supply",
+      "detail": "Place of supply is a different state from the buyer's GSTIN state."
+    }
+  ],
+  "expected_findings": [
+    "PLACE_OF_SUPPLY_MISMATCH"
+  ],
+  "duplicate_of": null
+}

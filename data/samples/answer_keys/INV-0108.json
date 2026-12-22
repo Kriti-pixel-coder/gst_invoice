@@ -1,0 +1,102 @@
+{
+  "id": "INV-0108",
+  "file": "INV-0108.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 3,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Sharma Logistics LLP",
+    "supplier_gstin": "27NCVFS5409T1ZI",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "2627-0098",
+    "invoice_date": "2026-07-19",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "28758.32",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "3750.47",
+    "cess_total": "0.00",
+    "round_off": "0.21",
+    "invoice_total": "32509",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "71",
+        "unit": "NOS",
+        "rate": "154.50",
+        "discount": "0.00",
+        "taxable_value": "10969.50",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "548.48"
+      },
+      {
+        "line_no": 2,
+        "description": "Laptop stand, aluminium",
+        "hsn_sac": "8473",
+        "quantity": "4",
+        "unit": "NOS",
+        "rate": "874.10",
+        "discount": "0.00",
+        "taxable_value": "3496.40",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "629.35"
+      },
+      {
+        "line_no": 3,
+        "description": "Office chair, ergonomic",
+        "hsn_sac": "9401",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "4764.14",
+        "discount": "0.00",
+        "taxable_value": "14292.42",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "2572.64"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

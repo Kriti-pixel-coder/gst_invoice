@@ -1,0 +1,83 @@
+{
+  "id": "INV-0050",
+  "file": "INV-0050.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 1,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Pillai Electricals LLP",
+    "supplier_gstin": "33VMVFP2851T1ZZ",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "2526-0121",
+    "invoice_date": "2025-11-18",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "8045.00",
+    "cgst_total": "724.05",
+    "sgst_total": "724.05",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.10",
+    "invoice_total": "9493",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "2623.81",
+        "discount": "157.43",
+        "taxable_value": "8045.00",
+        "tax_rate_percent": "18",
+        "cgst": "724.05",
+        "sgst": "724.05",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "cgst",
+    "sgst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "LINE_TOTAL_MISMATCH",
+      "field": "items[0].taxable_value",
+      "detail": "Quantity times rate minus discount does not equal the line's taxable value."
+    }
+  ],
+  "expected_findings": [
+    "LINE_TOTAL_MISMATCH"
+  ],
+  "duplicate_of": null
+}

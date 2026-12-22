@@ -1,0 +1,86 @@
+{
+  "id": "INV-0145",
+  "file": "INV-0145.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 4,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2026-27",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Shah Hardware & Co.",
+    "supplier_gstin": "27TIZFS0711X1Z0",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "INV/2627/0169",
+    "invoice_date": "2026-11-15",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "18870.24",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "943.52",
+    "cess_total": "0.00",
+    "round_off": "0.24",
+    "invoice_total": "19814",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "47",
+        "unit": "NOS",
+        "rate": "227.82",
+        "discount": "0.00",
+        "taxable_value": "10707.54",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "535.38"
+      },
+      {
+        "line_no": 2,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "35",
+        "unit": "REAM",
+        "rate": "233.22",
+        "discount": "0.00",
+        "taxable_value": "8162.70",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "408.14"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

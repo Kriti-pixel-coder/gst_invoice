@@ -1,0 +1,73 @@
+{
+  "id": "INV-0074",
+  "file": "INV-0074.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 1,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Mehta Steel Works & Co.",
+    "supplier_gstin": "23DTNFM5663X1ZZ",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "B00253",
+    "invoice_date": "2026-02-09",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "50612.04",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "9110.17",
+    "cess_total": "0.00",
+    "round_off": "-0.21",
+    "invoice_total": "59722",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Ball bearing set 6204",
+        "hsn_sac": "8482",
+        "quantity": "58",
+        "unit": "SET",
+        "rate": "890.43",
+        "discount": "1032.90",
+        "taxable_value": "50612.04",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "9110.17"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "igst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

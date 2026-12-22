@@ -1,0 +1,124 @@
+{
+  "id": "INV-0079",
+  "file": "INV-0079.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Verma Packaging",
+    "supplier_gstin": "33UOEPV4339E1ZE",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/25-26/289",
+    "invoice_date": "2026-03-12",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "76177.86",
+    "cgst_total": "7984.15",
+    "sgst_total": "5144.05",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.06",
+    "invoice_total": "89306",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "20",
+        "unit": "REAM",
+        "rate": "224.55",
+        "discount": "0.00",
+        "taxable_value": "4491.00",
+        "tax_rate_percent": "5",
+        "cgst": "112.28",
+        "sgst": "112.28",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "2418.50",
+        "discount": "0.00",
+        "taxable_value": "7255.50",
+        "tax_rate_percent": "18",
+        "cgst": "653.00",
+        "sgst": "653.00",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "Software support services",
+        "hsn_sac": "9983",
+        "quantity": "15",
+        "unit": "HRS",
+        "rate": "1850.78",
+        "discount": "2776.17",
+        "taxable_value": "24985.53",
+        "tax_rate_percent": "18",
+        "cgst": "2248.70",
+        "sgst": "2248.70",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 4,
+        "description": "Office chair, ergonomic",
+        "hsn_sac": "9401",
+        "quantity": "9",
+        "unit": "NOS",
+        "rate": "4382.87",
+        "discount": "0.00",
+        "taxable_value": "39445.83",
+        "tax_rate_percent": "18",
+        "cgst": "4970.17",
+        "sgst": "2130.07",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "CGST_SGST_UNEQUAL",
+      "field": "items[3].cgst",
+      "detail": "CGST and SGST on one line are not equal."
+    }
+  ],
+  "expected_findings": [
+    "CGST_SGST_UNEQUAL"
+  ],
+  "duplicate_of": null
+}

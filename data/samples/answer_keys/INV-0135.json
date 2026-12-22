@@ -1,0 +1,88 @@
+{
+  "id": "INV-0135",
+  "file": "INV-0135.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Verma Packaging",
+    "supplier_gstin": "33UOEPV4339E1ZE",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/26-27/211",
+    "invoice_date": "2026-10-18",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "46189.77",
+    "cgst_total": "3367.24",
+    "sgst_total": "3367.24",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.25",
+    "invoice_total": "52924",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Wireless keyboard and mouse",
+        "hsn_sac": "8471",
+        "quantity": "16",
+        "unit": "SET",
+        "rate": "2127.40",
+        "discount": "0.00",
+        "taxable_value": "34038.40",
+        "tax_rate_percent": "18",
+        "cgst": "3063.46",
+        "sgst": "3063.46",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Packing cartons, 5-ply",
+        "hsn_sac": "4819",
+        "quantity": "367",
+        "unit": "NOS",
+        "rate": "33.11",
+        "discount": "0.00",
+        "taxable_value": "12151.37",
+        "tax_rate_percent": "5",
+        "cgst": "303.78",
+        "sgst": "303.78",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

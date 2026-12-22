@@ -1,0 +1,73 @@
+{
+  "id": "INV-0007",
+  "file": "INV-0007.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 2,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Nair Paper Mart & Co.",
+    "supplier_gstin": "33DJNFN2591O1Z2",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/25-26/273",
+    "invoice_date": "2025-04-25",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "23542.50",
+    "cgst_total": "588.56",
+    "sgst_total": "588.56",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.38",
+    "invoice_total": "24720",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "375",
+        "unit": "KGS",
+        "rate": "62.78",
+        "discount": "0.00",
+        "taxable_value": "23542.50",
+        "tax_rate_percent": "5",
+        "cgst": "588.56",
+        "sgst": "588.56",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,109 @@
+{
+  "id": "INV-0118",
+  "file": "INV-0118.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 4,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Shah Hardware & Co.",
+    "supplier_gstin": "50TIZFS0711X1ZB",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "INV/2627/0168",
+    "invoice_date": "2026-08-24",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "56664.15",
+    "cgst_total": "1416.60",
+    "sgst_total": "1416.60",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.35",
+    "invoice_total": "59497",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "80",
+        "unit": "REAM",
+        "rate": "233.10",
+        "discount": "1864.80",
+        "taxable_value": "16783.20",
+        "tax_rate_percent": "5",
+        "cgst": "419.58",
+        "sgst": "419.58",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Ball pens, box of 50",
+        "hsn_sac": "9608",
+        "quantity": "36",
+        "unit": "BOX",
+        "rate": "180.36",
+        "discount": "0.00",
+        "taxable_value": "6492.96",
+        "tax_rate_percent": "5",
+        "cgst": "162.32",
+        "sgst": "162.32",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "87",
+        "unit": "NOS",
+        "rate": "383.77",
+        "discount": "0.00",
+        "taxable_value": "33387.99",
+        "tax_rate_percent": "5",
+        "cgst": "834.70",
+        "sgst": "834.70",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "GSTIN_STATE_CODE",
+      "field": "supplier_gstin",
+      "detail": "First two digits of the supplier GSTIN are not a state code."
+    }
+  ],
+  "expected_findings": [
+    "GSTIN_STATE_CODE"
+  ],
+  "duplicate_of": null
+}

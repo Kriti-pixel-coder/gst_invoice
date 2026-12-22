@@ -1,0 +1,81 @@
+{
+  "id": "INV-0002",
+  "file": "INV-0002.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 1,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Patel Steel Works Pvt Ltd",
+    "supplier_gstin": "19BBSCP7811Q1Z9",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "INV/2526/0152",
+    "invoice_date": "2025-04-07",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "74679.62",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "13442.33",
+    "cess_total": "0.00",
+    "round_off": "0.05",
+    "invoice_total": "89324",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Ball bearing set 6204",
+        "hsn_sac": "8482",
+        "quantity": "62",
+        "unit": "SET",
+        "rate": "1204.51",
+        "discount": "0.00",
+        "taxable_value": "74679.62",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "13442.33"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "igst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "TOTAL_MISMATCH",
+      "field": "invoice_total",
+      "detail": "Invoice total does not equal taxable value plus taxes."
+    }
+  ],
+  "expected_findings": [
+    "TOTAL_MISMATCH"
+  ],
+  "duplicate_of": null
+}

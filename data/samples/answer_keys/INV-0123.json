@@ -1,0 +1,81 @@
+{
+  "id": "INV-0123",
+  "file": "INV-0123.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 2,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Mehta Logistics LLP",
+    "supplier_gstin": "33OMIFM9125H1ZO",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/26-27/078",
+    "invoice_date": "2026-09-19",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "23310.72",
+    "cgst_total": "2097.96",
+    "sgst_total": "2097.96",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.36",
+    "invoice_total": "27507",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Hydraulic hose assembly",
+        "hsn_sac": "4009",
+        "quantity": "24",
+        "unit": "NOS",
+        "rate": "971.28",
+        "discount": "0.00",
+        "taxable_value": "23310.72",
+        "tax_rate_percent": "18",
+        "cgst": "2097.96",
+        "sgst": "2097.96",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "GSTIN_CHECKSUM",
+      "field": "supplier_gstin",
+      "detail": "Last character of the supplier GSTIN is wrong."
+    }
+  ],
+  "expected_findings": [
+    "GSTIN_CHECKSUM"
+  ],
+  "duplicate_of": null
+}

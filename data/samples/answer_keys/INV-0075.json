@@ -1,0 +1,88 @@
+{
+  "id": "INV-0075",
+  "file": "INV-0075.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Verma Packaging",
+    "supplier_gstin": "33UOEPV4339E1ZE",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/25-26/288",
+    "invoice_date": "2026-02-12",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "17251.33",
+    "cgst_total": "1552.62",
+    "sgst_total": "1552.62",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.43",
+    "invoice_total": "20357",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Printer toner cartridge",
+        "hsn_sac": "8443",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "4949.55",
+        "discount": "0.00",
+        "taxable_value": "14848.65",
+        "tax_rate_percent": "18",
+        "cgst": "1336.38",
+        "sgst": "1336.38",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "1",
+        "unit": "NOS",
+        "rate": "2402.68",
+        "discount": "0.00",
+        "taxable_value": "2402.68",
+        "tax_rate_percent": "18",
+        "cgst": "216.24",
+        "sgst": "216.24",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

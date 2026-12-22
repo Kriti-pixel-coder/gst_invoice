@@ -1,0 +1,95 @@
+{
+  "id": "INV-0043",
+  "file": "INV-0043.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Mehta Logistics LLP",
+    "supplier_gstin": "33OMIFM9125H1Z6",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/25-26/011",
+    "invoice_date": "2025-10-13",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "95393.45",
+    "cgst_total": "8585.41",
+    "sgst_total": "8585.41",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.27",
+    "invoice_total": "111109",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "4",
+        "unit": "NOS",
+        "rate": "2540.55",
+        "discount": "0.00",
+        "taxable_value": "10162.20",
+        "tax_rate_percent": "18",
+        "cgst": "914.60",
+        "sgst": "914.60",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Steel storage cabinet",
+        "hsn_sac": "9403",
+        "quantity": "5",
+        "unit": "NOS",
+        "rate": "17046.25",
+        "discount": "0.00",
+        "taxable_value": "85231.25",
+        "tax_rate_percent": "18",
+        "cgst": "7670.81",
+        "sgst": "7670.81",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "TOTAL_MISMATCH",
+      "field": "invoice_total",
+      "detail": "Invoice total does not equal taxable value plus taxes."
+    }
+  ],
+  "expected_findings": [
+    "TOTAL_MISMATCH"
+  ],
+  "duplicate_of": null
+}

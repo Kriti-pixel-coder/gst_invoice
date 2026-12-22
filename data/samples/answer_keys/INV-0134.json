@@ -1,0 +1,74 @@
+{
+  "id": "INV-0134",
+  "file": "INV-0134.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Pillai Packaging",
+    "supplier_gstin": "27OSIPP0106Y1ZL",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "INV/2627/0040",
+    "invoice_date": "2026-10-18",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "10148.20",
+    "cgst_total": "913.34",
+    "sgst_total": "913.34",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.12",
+    "invoice_total": "11975",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "4",
+        "unit": "NOS",
+        "rate": "2537.05",
+        "discount": "0.00",
+        "taxable_value": "10148.20",
+        "tax_rate_percent": "18",
+        "cgst": "913.34",
+        "sgst": "913.34",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

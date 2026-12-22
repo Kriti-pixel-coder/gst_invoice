@@ -1,0 +1,102 @@
+{
+  "id": "INV-0105",
+  "file": "INV-0105.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Khan Enterprises Pvt Ltd",
+    "supplier_gstin": "29STBCK1343N1ZR",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "B00132",
+    "invoice_date": "2026-07-15",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "76349.70",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "11162.71",
+    "cess_total": "0.00",
+    "round_off": "-0.41",
+    "invoice_total": "87512",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Software support services",
+        "hsn_sac": "9983",
+        "quantity": "23",
+        "unit": "HRS",
+        "rate": "1729.22",
+        "discount": "1988.60",
+        "taxable_value": "37783.46",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "6801.02"
+      },
+      {
+        "line_no": 2,
+        "description": "Printing and branding services",
+        "hsn_sac": "9989",
+        "quantity": "5",
+        "unit": "NOS",
+        "rate": "3743.66",
+        "discount": "0.00",
+        "taxable_value": "18718.30",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "3369.29"
+      },
+      {
+        "line_no": 3,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "98",
+        "unit": "NOS",
+        "rate": "202.53",
+        "discount": "0.00",
+        "taxable_value": "19847.94",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "992.40"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

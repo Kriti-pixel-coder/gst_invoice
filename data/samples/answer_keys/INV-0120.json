@@ -1,0 +1,110 @@
+{
+  "id": "INV-0120",
+  "file": "INV-0120.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 3,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Verma Packaging",
+    "supplier_gstin": "33UOEPV4339E1Z3",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "SI/26-27/208",
+    "invoice_date": "2026-08-30",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "37638.38",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "1881.92",
+    "cess_total": "0.00",
+    "round_off": "-0.30",
+    "invoice_total": "39520",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "66",
+        "unit": "REAM",
+        "rate": "319.10",
+        "discount": "0.00",
+        "taxable_value": "21060.60",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "1053.03"
+      },
+      {
+        "line_no": 2,
+        "description": "Ball pens, box of 50",
+        "hsn_sac": "9608",
+        "quantity": "44",
+        "unit": "BOX",
+        "rate": "189.69",
+        "discount": "0.00",
+        "taxable_value": "8346.36",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "417.32"
+      },
+      {
+        "line_no": 3,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "194",
+        "unit": "KGS",
+        "rate": "42.43",
+        "discount": "0.00",
+        "taxable_value": "8231.42",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "411.57"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "GSTIN_CHECKSUM",
+      "field": "supplier_gstin",
+      "detail": "Last character of the supplier GSTIN is wrong."
+    }
+  ],
+  "expected_findings": [
+    "GSTIN_CHECKSUM"
+  ],
+  "duplicate_of": null
+}

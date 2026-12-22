@@ -1,0 +1,103 @@
+{
+  "id": "INV-0128",
+  "file": "INV-0128.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 1,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Patel Steel Works Pvt Ltd",
+    "supplier_gstin": "19BBSCP7811Q1Z9",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "INV/2627/0201",
+    "invoice_date": "2026-09-28",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "33024.85",
+    "cgst_total": "825.62",
+    "sgst_total": "825.62",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.09",
+    "invoice_total": "34676",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "71",
+        "unit": "KGS",
+        "rate": "44.63",
+        "discount": "0.00",
+        "taxable_value": "3168.73",
+        "tax_rate_percent": "5",
+        "cgst": "79.22",
+        "sgst": "79.22",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "19",
+        "unit": "REAM",
+        "rate": "306.21",
+        "discount": "0.00",
+        "taxable_value": "5817.99",
+        "tax_rate_percent": "5",
+        "cgst": "145.45",
+        "sgst": "145.45",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "Packing cartons, 5-ply",
+        "hsn_sac": "4819",
+        "quantity": "687",
+        "unit": "NOS",
+        "rate": "34.99",
+        "discount": "0.00",
+        "taxable_value": "24038.13",
+        "tax_rate_percent": "5",
+        "cgst": "600.95",
+        "sgst": "600.95",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "cgst",
+    "sgst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

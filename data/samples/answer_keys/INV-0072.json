@@ -1,0 +1,109 @@
+{
+  "id": "INV-0072",
+  "file": "INV-0072.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 4,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2025-26",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Joshi Auto Spares",
+    "supplier_gstin": "19FMAPJ6396I1ZH",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "SI/25-26/239",
+    "invoice_date": "2026-02-02",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "117636.55",
+    "cgst_total": "10681.29",
+    "sgst_total": "10681.29",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.13",
+    "invoice_total": "138999",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Steel storage cabinet",
+        "hsn_sac": "9403",
+        "quantity": "6",
+        "unit": "NOS",
+        "rate": "15115.03",
+        "discount": "4534.51",
+        "taxable_value": "86155.67",
+        "tax_rate_percent": "18",
+        "cgst": "7754.01",
+        "sgst": "7754.01",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Printer toner cartridge",
+        "hsn_sac": "8443",
+        "quantity": "7",
+        "unit": "NOS",
+        "rate": "4397.70",
+        "discount": "615.68",
+        "taxable_value": "30168.22",
+        "tax_rate_percent": "18",
+        "cgst": "2715.14",
+        "sgst": "2715.14",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "2",
+        "unit": "NOS",
+        "rate": "656.33",
+        "discount": "0.00",
+        "taxable_value": "1312.66",
+        "tax_rate_percent": "18",
+        "cgst": "212.14",
+        "sgst": "212.14",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "TAX_AMOUNT_MISMATCH",
+      "field": "items[2].tax",
+      "detail": "Tax on one line does not equal taxable value times the rate."
+    }
+  ],
+  "expected_findings": [
+    "TAX_AMOUNT_MISMATCH"
+  ],
+  "duplicate_of": null
+}

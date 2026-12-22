@@ -1,0 +1,109 @@
+{
+  "id": "INV-0137",
+  "file": "INV-0137.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "",
+    "supplier_gstin": "03TKPFS0319D1ZH",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "B00055",
+    "invoice_date": "2026-10-24",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "84645.69",
+    "cgst_total": "6659.18",
+    "sgst_total": "6659.18",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.05",
+    "invoice_total": "97964",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Wireless keyboard and mouse",
+        "hsn_sac": "8471",
+        "quantity": "29",
+        "unit": "SET",
+        "rate": "2410.10",
+        "discount": "0.00",
+        "taxable_value": "69892.90",
+        "tax_rate_percent": "18",
+        "cgst": "6290.36",
+        "sgst": "6290.36",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "29",
+        "unit": "NOS",
+        "rate": "230.01",
+        "discount": "0.00",
+        "taxable_value": "6670.29",
+        "tax_rate_percent": "5",
+        "cgst": "166.76",
+        "sgst": "166.76",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "122",
+        "unit": "KGS",
+        "rate": "66.25",
+        "discount": "0.00",
+        "taxable_value": "8082.50",
+        "tax_rate_percent": "5",
+        "cgst": "202.06",
+        "sgst": "202.06",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "MISSING_FIELD",
+      "field": "supplier_name",
+      "detail": "Supplier name is missing."
+    }
+  ],
+  "expected_findings": [
+    "MISSING_FIELD"
+  ],
+  "duplicate_of": null
+}

@@ -1,0 +1,87 @@
+{
+  "id": "INV-0142",
+  "file": "INV-0142.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Singh Industries LLP",
+    "supplier_gstin": "03TKPFS0319D1ZH",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "B00056",
+    "invoice_date": "2026-11-05",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "42409.09",
+    "cgst_total": "3454.31",
+    "sgst_total": "3454.31",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.29",
+    "invoice_total": "49318",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "197",
+        "unit": "KGS",
+        "rate": "28.31",
+        "discount": "0.00",
+        "taxable_value": "5577.07",
+        "tax_rate_percent": "5",
+        "cgst": "139.43",
+        "sgst": "139.43",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Hydraulic hose assembly",
+        "hsn_sac": "4009",
+        "quantity": "37",
+        "unit": "NOS",
+        "rate": "995.46",
+        "discount": "0.00",
+        "taxable_value": "36832.02",
+        "tax_rate_percent": "18",
+        "cgst": "3314.88",
+        "sgst": "3314.88",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,101 @@
+{
+  "id": "INV-0069",
+  "file": "INV-0069.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 2,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Bose Logistics",
+    "supplier_gstin": "03HHCPB5539A1ZZ",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "INV/2526/0253",
+    "invoice_date": "2026-01-21",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "98006.87",
+    "cgst_total": "8820.62",
+    "sgst_total": "8820.62",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.11",
+    "invoice_total": "115648",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Printing and branding services",
+        "hsn_sac": "9989",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "5703.66",
+        "discount": "0.00",
+        "taxable_value": "17110.98",
+        "tax_rate_percent": "18",
+        "cgst": "1539.99",
+        "sgst": "1539.99",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Laptop stand, aluminium",
+        "hsn_sac": "8473",
+        "quantity": "25",
+        "unit": "NOS",
+        "rate": "1110.19",
+        "discount": "2775.48",
+        "taxable_value": "24979.27",
+        "tax_rate_percent": "18",
+        "cgst": "2248.13",
+        "sgst": "2248.13",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "Ball bearing set 6204",
+        "hsn_sac": "8482",
+        "quantity": "74",
+        "unit": "SET",
+        "rate": "755.63",
+        "discount": "0.00",
+        "taxable_value": "55916.62",
+        "tax_rate_percent": "18",
+        "cgst": "5032.50",
+        "sgst": "5032.50",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

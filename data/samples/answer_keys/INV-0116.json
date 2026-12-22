@@ -1,0 +1,138 @@
+{
+  "id": "INV-0116",
+  "file": "INV-0116.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2026-27",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Sharma Logistics LLP",
+    "supplier_gstin": "27NCVFS5409T1ZI",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "2627-0097",
+    "invoice_date": "2026-08-21",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "133537.15",
+    "cgst_total": "11163.27",
+    "sgst_total": "11163.27",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.31",
+    "invoice_total": "155864",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Wireless keyboard and mouse",
+        "hsn_sac": "8471",
+        "quantity": "20",
+        "unit": "SET",
+        "rate": "2286.40",
+        "discount": "0.00",
+        "taxable_value": "45728.00",
+        "tax_rate_percent": "18",
+        "cgst": "4115.52",
+        "sgst": "4115.52",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Software support services",
+        "hsn_sac": "9983",
+        "quantity": "12",
+        "unit": "HRS",
+        "rate": "1283.75",
+        "discount": "0.00",
+        "taxable_value": "15405.00",
+        "tax_rate_percent": "18",
+        "cgst": "1386.45",
+        "sgst": "1386.45",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "Office chair, ergonomic",
+        "hsn_sac": "9401",
+        "quantity": "9",
+        "unit": "NOS",
+        "rate": "5908.07",
+        "discount": "0.00",
+        "taxable_value": "53172.63",
+        "tax_rate_percent": "18",
+        "cgst": "4785.54",
+        "sgst": "4785.54",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 4,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "2",
+        "unit": "NOS",
+        "rate": "3038.29",
+        "discount": "0.00",
+        "taxable_value": "6076.58",
+        "tax_rate_percent": "18",
+        "cgst": "546.89",
+        "sgst": "546.89",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 5,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "34",
+        "unit": "NOS",
+        "rate": "386.91",
+        "discount": "0.00",
+        "taxable_value": "13154.94",
+        "tax_rate_percent": "5",
+        "cgst": "328.87",
+        "sgst": "328.87",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "DUPLICATE_INVOICE",
+      "field": "invoice_number",
+      "detail": "Same supplier GSTIN, invoice number and financial year as INV-0115."
+    }
+  ],
+  "expected_findings": [
+    "DUPLICATE_INVOICE"
+  ],
+  "duplicate_of": "INV-0115"
+}

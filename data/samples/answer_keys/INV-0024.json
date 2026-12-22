@@ -1,0 +1,73 @@
+{
+  "id": "INV-0024",
+  "file": "INV-0024.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2025-26",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Bose Logistics",
+    "supplier_gstin": "03HHCPB5539A1ZZ",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "INV/2526/0254",
+    "invoice_date": "2025-07-29",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "18614.25",
+    "cgst_total": "1116.86",
+    "sgst_total": "1116.86",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.03",
+    "invoice_total": "20848",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "75",
+        "unit": "NOS",
+        "rate": "248.19",
+        "discount": "0.00",
+        "taxable_value": "18614.25",
+        "tax_rate_percent": "12",
+        "cgst": "1116.86",
+        "sgst": "1116.86",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

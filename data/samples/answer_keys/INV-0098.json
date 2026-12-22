@@ -1,0 +1,109 @@
+{
+  "id": "INV-0098",
+  "file": "INV-0098.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 1,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Menon Industries",
+    "supplier_gstin": "19OXBPM1612B1ZO",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "SI/26-27/064",
+    "invoice_date": "2026-06-23",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "42384.06",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "3885.00",
+    "cess_total": "0.00",
+    "round_off": "-0.06",
+    "invoice_total": "46269",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Software support services",
+        "hsn_sac": "9983",
+        "quantity": "11",
+        "unit": "HRS",
+        "rate": "875.96",
+        "discount": "0.00",
+        "taxable_value": "9635.56",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "1734.40"
+      },
+      {
+        "line_no": 2,
+        "description": "Laptop stand, aluminium",
+        "hsn_sac": "8473",
+        "quantity": "2",
+        "unit": "NOS",
+        "rate": "1973.77",
+        "discount": "0.00",
+        "taxable_value": "3947.54",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "710.56"
+      },
+      {
+        "line_no": 3,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "96",
+        "unit": "REAM",
+        "rate": "300.01",
+        "discount": "0.00",
+        "taxable_value": "28800.96",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "1440.04"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "igst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "TAX_SPLIT_WRONG",
+      "field": "igst_total",
+      "detail": "IGST is charged although supplier and place of supply are in the same state."
+    }
+  ],
+  "expected_findings": [
+    "TAX_SPLIT_WRONG"
+  ],
+  "duplicate_of": null
+}

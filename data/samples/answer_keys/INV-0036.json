@@ -1,0 +1,95 @@
+{
+  "id": "INV-0036",
+  "file": "INV-0036.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 4,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Verma Hardware LLP",
+    "supplier_gstin": "03VPGFV8834E1ZP",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "INV/2526/0229",
+    "invoice_date": "2025-09-18",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "41532.65",
+    "cgst_total": "1693.19",
+    "sgst_total": "1693.19",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.03",
+    "invoice_total": "44919",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "55",
+        "unit": "REAM",
+        "rate": "281.49",
+        "discount": "0.00",
+        "taxable_value": "15481.95",
+        "tax_rate_percent": "12",
+        "cgst": "1041.92",
+        "sgst": "1041.92",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "377",
+        "unit": "KGS",
+        "rate": "69.10",
+        "discount": "0.00",
+        "taxable_value": "26050.70",
+        "tax_rate_percent": "5",
+        "cgst": "651.27",
+        "sgst": "651.27",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "TAX_AMOUNT_MISMATCH",
+      "field": "items[0].tax",
+      "detail": "Tax on one line does not equal taxable value times the rate."
+    }
+  ],
+  "expected_findings": [
+    "TAX_AMOUNT_MISMATCH"
+  ],
+  "duplicate_of": null
+}

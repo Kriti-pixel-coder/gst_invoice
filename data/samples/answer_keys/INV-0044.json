@@ -1,0 +1,82 @@
+{
+  "id": "INV-0044",
+  "file": "INV-0044.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 3,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Khan Enterprises Pvt Ltd",
+    "supplier_gstin": "29STBCK1343N1ZR",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "",
+    "invoice_date": "2025-10-19",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "44667.00",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "8040.06",
+    "cess_total": "0.00",
+    "round_off": "-0.06",
+    "invoice_total": "52707",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Wireless keyboard and mouse",
+        "hsn_sac": "8471",
+        "quantity": "21",
+        "unit": "SET",
+        "rate": "2127.00",
+        "discount": "0.00",
+        "taxable_value": "44667.00",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "8040.06"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "MISSING_FIELD",
+      "field": "invoice_number",
+      "detail": "Invoice number is missing."
+    }
+  ],
+  "expected_findings": [
+    "MISSING_FIELD"
+  ],
+  "duplicate_of": null
+}

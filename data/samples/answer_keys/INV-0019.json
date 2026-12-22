@@ -1,0 +1,101 @@
+{
+  "id": "INV-0019",
+  "file": "INV-0019.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 1,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Menon Industries",
+    "supplier_gstin": "19OXBPM1612B1ZO",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "SI/25-26/125",
+    "invoice_date": "2025-06-27",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "66815.96",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "16177.43",
+    "cess_total": "0.00",
+    "round_off": "-0.39",
+    "invoice_total": "82993",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Printing and branding services",
+        "hsn_sac": "9989",
+        "quantity": "2",
+        "unit": "NOS",
+        "rate": "6679.57",
+        "discount": "0.00",
+        "taxable_value": "13359.14",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "2404.65"
+      },
+      {
+        "line_no": 2,
+        "description": "Hydraulic hose assembly",
+        "hsn_sac": "4009",
+        "quantity": "33",
+        "unit": "NOS",
+        "rate": "1323.94",
+        "discount": "2184.50",
+        "taxable_value": "41505.52",
+        "tax_rate_percent": "28",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "11621.55"
+      },
+      {
+        "line_no": 3,
+        "description": "Annual maintenance contract, AC units",
+        "hsn_sac": "9987",
+        "quantity": "2",
+        "unit": "NOS",
+        "rate": "6639.61",
+        "discount": "1327.92",
+        "taxable_value": "11951.30",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "2151.23"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "igst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

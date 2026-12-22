@@ -1,0 +1,101 @@
+{
+  "id": "INV-0140",
+  "file": "INV-0140.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Nair Paper Mart & Co.",
+    "supplier_gstin": "33DJNFN2591O1Z2",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/26-27/260",
+    "invoice_date": "2026-10-28",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "30375.38",
+    "cgst_total": "2733.79",
+    "sgst_total": "2733.79",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.04",
+    "invoice_total": "35843",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "4",
+        "unit": "NOS",
+        "rate": "2601.44",
+        "discount": "0.00",
+        "taxable_value": "10405.76",
+        "tax_rate_percent": "18",
+        "cgst": "936.52",
+        "sgst": "936.52",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Printer toner cartridge",
+        "hsn_sac": "8443",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "2188.55",
+        "discount": "131.31",
+        "taxable_value": "6434.34",
+        "tax_rate_percent": "18",
+        "cgst": "579.09",
+        "sgst": "579.09",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "Ball bearing set 6204",
+        "hsn_sac": "8482",
+        "quantity": "42",
+        "unit": "SET",
+        "rate": "339.23",
+        "discount": "712.38",
+        "taxable_value": "13535.28",
+        "tax_rate_percent": "18",
+        "cgst": "1218.18",
+        "sgst": "1218.18",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

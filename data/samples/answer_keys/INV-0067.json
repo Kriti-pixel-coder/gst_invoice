@@ -1,0 +1,74 @@
+{
+  "id": "INV-0067",
+  "file": "INV-0067.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 3,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2025-26",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Bose Steel Works",
+    "supplier_gstin": "07FXPPB7373I1ZY",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "INV/2526/0276",
+    "invoice_date": "2026-01-18",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "5577.79",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "278.89",
+    "cess_total": "0.00",
+    "round_off": "0.32",
+    "invoice_total": "5857",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Ball pens, box of 50",
+        "hsn_sac": "9608",
+        "quantity": "32",
+        "unit": "BOX",
+        "rate": "183.48",
+        "discount": "293.57",
+        "taxable_value": "5577.79",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "278.89"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

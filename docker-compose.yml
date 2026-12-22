@@ -1,0 +1,27 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///data/runtime/inbox.db}
+      UPLOAD_DIR: ${UPLOAD_DIR:-data/runtime/uploads}
+      SAMPLES_DIR: ${SAMPLES_DIR:-data/samples}
+      TESSERACT_CMD: tesseract
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      LOAD_SAMPLE_DATA: "false"
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_MODEL: ${GROQ_MODEL:-}
+      FALL_BACK_GROQ_API_KEY: ${FALL_BACK_GROQ_API_KEY:-}
+      FALL_BACK_GROQ_MODEL: ${FALL_BACK_GROQ_MODEL:-}
+      BOOTSTRAP_EXTRACTOR: ${BOOTSTRAP_EXTRACTOR:-auto}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-10}
+      MAX_PDF_PAGES: ${MAX_PDF_PAGES:-20}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    volumes:
+      - ./data/runtime:/app/data/runtime
+    restart: unless-stopped

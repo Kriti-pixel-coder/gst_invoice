@@ -1,0 +1,137 @@
+{
+  "id": "INV-0064",
+  "file": "INV-0064.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 4,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2025-26",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Shah Hardware & Co.",
+    "supplier_gstin": "27TIZFS0711X1Z",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "INV/2526/0193",
+    "invoice_date": "2025-12-18",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "94724.69",
+    "cgst_total": "6984.91",
+    "sgst_total": "6984.91",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.49",
+    "invoice_total": "108695",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Printing and branding services",
+        "hsn_sac": "9989",
+        "quantity": "4",
+        "unit": "NOS",
+        "rate": "2224.23",
+        "discount": "0.00",
+        "taxable_value": "8896.92",
+        "tax_rate_percent": "18",
+        "cgst": "800.72",
+        "sgst": "800.72",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "113",
+        "unit": "REAM",
+        "rate": "233.01",
+        "discount": "2633.01",
+        "taxable_value": "23697.12",
+        "tax_rate_percent": "5",
+        "cgst": "592.43",
+        "sgst": "592.43",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "Software support services",
+        "hsn_sac": "9983",
+        "quantity": "19",
+        "unit": "HRS",
+        "rate": "1360.40",
+        "discount": "1292.38",
+        "taxable_value": "24555.22",
+        "tax_rate_percent": "18",
+        "cgst": "2209.97",
+        "sgst": "2209.97",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 4,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "4",
+        "unit": "NOS",
+        "rate": "3091.09",
+        "discount": "0.00",
+        "taxable_value": "12364.36",
+        "tax_rate_percent": "18",
+        "cgst": "1112.79",
+        "sgst": "1112.79",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 5,
+        "description": "Annual maintenance contract, AC units",
+        "hsn_sac": "9987",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "8403.69",
+        "discount": "0.00",
+        "taxable_value": "25211.07",
+        "tax_rate_percent": "18",
+        "cgst": "2269.00",
+        "sgst": "2269.00",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "GSTIN_FORMAT",
+      "field": "supplier_gstin",
+      "detail": "Supplier GSTIN is printed with only 14 characters."
+    }
+  ],
+  "expected_findings": [
+    "GSTIN_FORMAT"
+  ],
+  "duplicate_of": null
+}

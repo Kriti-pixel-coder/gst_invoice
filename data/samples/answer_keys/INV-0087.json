@@ -1,0 +1,89 @@
+{
+  "id": "INV-0087",
+  "file": "INV-0087.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 1,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Naidu IT Solutions Pvt Ltd",
+    "supplier_gstin": "33DEUCN2621Z1Z3",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "INV/2627/0262",
+    "invoice_date": "2026-05-08",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "23002.30",
+    "cgst_total": "977.00",
+    "sgst_total": "977.00",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.30",
+    "invoice_total": "24956",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Packing cartons, 5-ply",
+        "hsn_sac": "4819",
+        "quantity": "658",
+        "unit": "NOS",
+        "rate": "25.56",
+        "discount": "0.00",
+        "taxable_value": "16818.48",
+        "tax_rate_percent": "5",
+        "cgst": "420.46",
+        "sgst": "420.46",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Wireless keyboard and mouse",
+        "hsn_sac": "8471",
+        "quantity": "2",
+        "unit": "SET",
+        "rate": "3091.91",
+        "discount": "0.00",
+        "taxable_value": "6183.82",
+        "tax_rate_percent": "18",
+        "cgst": "556.54",
+        "sgst": "556.54",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "cgst",
+    "sgst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

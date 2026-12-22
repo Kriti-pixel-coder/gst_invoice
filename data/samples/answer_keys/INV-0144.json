@@ -1,0 +1,88 @@
+{
+  "id": "INV-0144",
+  "file": "INV-0144.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 3,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Khan Enterprises Pvt Ltd",
+    "supplier_gstin": "29STBCK1343N1ZR",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "B00134",
+    "invoice_date": "2026-11-14",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "73143.94",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "10977.94",
+    "cess_total": "0.00",
+    "round_off": "0.12",
+    "invoice_total": "84122",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "71",
+        "unit": "REAM",
+        "rate": "237.05",
+        "discount": "0.00",
+        "taxable_value": "16830.55",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "841.53"
+      },
+      {
+        "line_no": 2,
+        "description": "Wireless keyboard and mouse",
+        "hsn_sac": "8471",
+        "quantity": "21",
+        "unit": "SET",
+        "rate": "2681.59",
+        "discount": "0.00",
+        "taxable_value": "56313.39",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "10136.41"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

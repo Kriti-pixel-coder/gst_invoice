@@ -1,0 +1,97 @@
+{
+  "id": "INV-0018",
+  "file": "INV-0018.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 1,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Naidu IT Solutions Pvt Ltd",
+    "supplier_gstin": "33DEUCN2621Z1Z3",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "INV/2526/0198",
+    "invoice_date": "2025-06-20",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "49560.37",
+    "cgst_total": "4497.43",
+    "sgst_total": "4497.43",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.23",
+    "invoice_total": "58555",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Software support services",
+        "hsn_sac": "9983",
+        "quantity": "10",
+        "unit": "HRS",
+        "rate": "2070.48",
+        "discount": "2070.48",
+        "taxable_value": "18634.32",
+        "tax_rate_percent": "18",
+        "cgst": "1714.09",
+        "sgst": "1714.09",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Printer toner cartridge",
+        "hsn_sac": "8443",
+        "quantity": "5",
+        "unit": "NOS",
+        "rate": "6185.21",
+        "discount": "0.00",
+        "taxable_value": "30926.05",
+        "tax_rate_percent": "18",
+        "cgst": "2783.34",
+        "sgst": "2783.34",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "cgst",
+    "sgst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "TAX_AMOUNT_MISMATCH",
+      "field": "items[0].tax",
+      "detail": "Tax on one line does not equal taxable value times the rate."
+    }
+  ],
+  "expected_findings": [
+    "TAX_AMOUNT_MISMATCH"
+  ],
+  "duplicate_of": null
+}

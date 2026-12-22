@@ -1,0 +1,95 @@
+{
+  "id": "INV-0121",
+  "file": "INV-0121.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Reddy Print Works LLP",
+    "supplier_gstin": "03VPRFR2705I1ZR",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "2627-0016",
+    "invoice_date": "2026-09-09",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "12217.47",
+    "cgst_total": "786.05",
+    "sgst_total": "786.05",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.43",
+    "invoice_total": "13790",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "588.97",
+        "discount": "0.00",
+        "taxable_value": "1766.91",
+        "tax_rate_percent": "18",
+        "cgst": "159.02",
+        "sgst": "159.02",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "32",
+        "unit": "NOS",
+        "rate": "326.58",
+        "discount": "0.00",
+        "taxable_value": "10450.56",
+        "tax_rate_percent": "12",
+        "cgst": "627.03",
+        "sgst": "627.03",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "RATE_NOT_VALID_FOR_DATE",
+      "field": "items[1].tax_rate_percent",
+      "detail": "12% GST is charged on an invoice dated after that rate was removed."
+    }
+  ],
+  "expected_findings": [
+    "RATE_NOT_VALID_FOR_DATE"
+  ],
+  "duplicate_of": null
+}

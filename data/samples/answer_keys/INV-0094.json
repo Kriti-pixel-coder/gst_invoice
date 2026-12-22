@@ -1,0 +1,95 @@
+{
+  "id": "INV-0094",
+  "file": "INV-0094.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 4,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Menon Office Supplies LLP",
+    "supplier_gstin": "08ZNZFM4065I1Z5",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "2627-0283",
+    "invoice_date": "2026-06-10",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "21203.76",
+    "cgst_total": "1390.14",
+    "sgst_total": "1390.12",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.02",
+    "invoice_total": "23984",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Software support services",
+        "hsn_sac": "9983",
+        "quantity": "11",
+        "unit": "HRS",
+        "rate": "1227.39",
+        "discount": "270.03",
+        "taxable_value": "13231.26",
+        "tax_rate_percent": "18",
+        "cgst": "1190.82",
+        "sgst": "1190.81",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "50",
+        "unit": "NOS",
+        "rate": "159.45",
+        "discount": "0.00",
+        "taxable_value": "7972.50",
+        "tax_rate_percent": "5",
+        "cgst": "199.32",
+        "sgst": "199.31",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "TAX_SPLIT_WRONG",
+      "field": "cgst_total",
+      "detail": "CGST and SGST are charged although supplier and place of supply are in different states."
+    }
+  ],
+  "expected_findings": [
+    "TAX_SPLIT_WRONG"
+  ],
+  "duplicate_of": null
+}

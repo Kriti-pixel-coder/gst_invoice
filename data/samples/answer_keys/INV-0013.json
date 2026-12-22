@@ -1,0 +1,86 @@
+{
+  "id": "INV-0013",
+  "file": "INV-0013.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 4,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2025-26",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Nair Tools and Fasteners LLP",
+    "supplier_gstin": "06JTGFN5617G1Z0",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "2526-0114",
+    "invoice_date": "2025-05-17",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "62916.38",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "10795.45",
+    "cess_total": "0.00",
+    "round_off": "0.17",
+    "invoice_total": "73712",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "36",
+        "unit": "REAM",
+        "rate": "250.14",
+        "discount": "180.10",
+        "taxable_value": "8824.94",
+        "tax_rate_percent": "12",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "1058.99"
+      },
+      {
+        "line_no": 2,
+        "description": "Office chair, ergonomic",
+        "hsn_sac": "9401",
+        "quantity": "13",
+        "unit": "NOS",
+        "rate": "4160.88",
+        "discount": "0.00",
+        "taxable_value": "54091.44",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "9736.46"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

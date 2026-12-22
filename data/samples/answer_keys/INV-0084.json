@@ -1,0 +1,109 @@
+{
+  "id": "INV-0084",
+  "file": "INV-0084.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 1,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2026-27",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Khan Industries & Co.",
+    "supplier_gstin": "07ORWFK4956T1ZL",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "INV/2627/0261",
+    "invoice_date": "2026-04-12",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "81994.25",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "14758.96",
+    "cess_total": "0.00",
+    "round_off": "-0.21",
+    "invoice_total": "96753",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Ball bearing set 6204",
+        "hsn_sac": "8482",
+        "quantity": "24",
+        "unit": "SET",
+        "rate": "845.97",
+        "discount": "0.00",
+        "taxable_value": "20303.28",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "3654.59"
+      },
+      {
+        "line_no": 2,
+        "description": "Steel storage cabinet",
+        "hsn_sac": "9403",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "10990.15",
+        "discount": "0.00",
+        "taxable_value": "32970.45",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "5934.68"
+      },
+      {
+        "line_no": 3,
+        "description": "Printing and branding services",
+        "hsn_sac": "9989",
+        "quantity": "4",
+        "unit": "NOS",
+        "rate": "7180.13",
+        "discount": "0.00",
+        "taxable_value": "28720.52",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "5169.69"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "igst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "DUPLICATE_INVOICE",
+      "field": "invoice_number",
+      "detail": "Same supplier GSTIN, invoice number and financial year as INV-0083."
+    }
+  ],
+  "expected_findings": [
+    "DUPLICATE_INVOICE"
+  ],
+  "duplicate_of": "INV-0083"
+}

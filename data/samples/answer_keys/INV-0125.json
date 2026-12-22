@@ -1,0 +1,96 @@
+{
+  "id": "INV-0125",
+  "file": "INV-0125.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Bose Steel Works",
+    "supplier_gstin": "07FXPPB7373I1ZY",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "INV/2627/0005",
+    "invoice_date": "2026-09-21",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "61491.34",
+    "cgst_total": "5534.23",
+    "sgst_total": "5534.22",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.21",
+    "invoice_total": "72560",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Laptop stand, aluminium",
+        "hsn_sac": "8473",
+        "quantity": "19",
+        "unit": "NOS",
+        "rate": "1213.49",
+        "discount": "0.00",
+        "taxable_value": "23056.31",
+        "tax_rate_percent": "18",
+        "cgst": "2075.07",
+        "sgst": "2075.07",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Ball bearing set 6204",
+        "hsn_sac": "8482",
+        "quantity": "38",
+        "unit": "SET",
+        "rate": "1032.09",
+        "discount": "784.39",
+        "taxable_value": "38435.03",
+        "tax_rate_percent": "18",
+        "cgst": "3459.16",
+        "sgst": "3459.15",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "TAX_SPLIT_WRONG",
+      "field": "cgst_total",
+      "detail": "CGST and SGST are charged although supplier and place of supply are in different states."
+    }
+  ],
+  "expected_findings": [
+    "TAX_SPLIT_WRONG"
+  ],
+  "duplicate_of": null
+}

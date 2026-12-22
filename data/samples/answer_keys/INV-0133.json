@@ -1,0 +1,86 @@
+{
+  "id": "INV-0133",
+  "file": "INV-0133.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2026-27",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Gupta Packaging & Co.",
+    "supplier_gstin": "06KRCFG2267E1ZI",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "B00103",
+    "invoice_date": "2026-10-15",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "43264.93",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "2163.25",
+    "cess_total": "0.00",
+    "round_off": "-0.18",
+    "invoice_total": "45428",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Ball pens, box of 50",
+        "hsn_sac": "9608",
+        "quantity": "54",
+        "unit": "BOX",
+        "rate": "285.78",
+        "discount": "0.00",
+        "taxable_value": "15432.12",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "771.61"
+      },
+      {
+        "line_no": 2,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "79",
+        "unit": "NOS",
+        "rate": "391.46",
+        "discount": "3092.53",
+        "taxable_value": "27832.81",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "1391.64"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

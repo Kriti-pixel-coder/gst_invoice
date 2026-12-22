@@ -1,0 +1,88 @@
+{
+  "id": "INV-0130",
+  "file": "INV-0130.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Verma Packaging",
+    "supplier_gstin": "33UOEPV4339E1ZE",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "SI/26-27/213",
+    "invoice_date": "2026-10-02",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "21179.36",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "3234.38",
+    "cess_total": "0.00",
+    "round_off": "0.26",
+    "invoice_total": "24414",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "20",
+        "unit": "NOS",
+        "rate": "222.27",
+        "discount": "0.00",
+        "taxable_value": "4445.40",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "222.27"
+      },
+      {
+        "line_no": 2,
+        "description": "Printing and branding services",
+        "hsn_sac": "9989",
+        "quantity": "2",
+        "unit": "NOS",
+        "rate": "8807.35",
+        "discount": "880.74",
+        "taxable_value": "16733.96",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "3012.11"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

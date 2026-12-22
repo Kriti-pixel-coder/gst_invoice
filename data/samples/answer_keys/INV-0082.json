@@ -1,0 +1,103 @@
+{
+  "id": "INV-0082",
+  "file": "INV-0082.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 1,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Menon Industries",
+    "supplier_gstin": "19OXBPM1612B1ZO",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "SI/26-27/063",
+    "invoice_date": "2026-04-12",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "127108.22",
+    "cgst_total": "11439.73",
+    "sgst_total": "11439.73",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.32",
+    "invoice_total": "149988",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Software support services",
+        "hsn_sac": "9983",
+        "quantity": "11",
+        "unit": "HRS",
+        "rate": "2122.81",
+        "discount": "0.00",
+        "taxable_value": "23350.91",
+        "tax_rate_percent": "18",
+        "cgst": "2101.58",
+        "sgst": "2101.58",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Ball bearing set 6204",
+        "hsn_sac": "8482",
+        "quantity": "58",
+        "unit": "SET",
+        "rate": "1459.52",
+        "discount": "0.00",
+        "taxable_value": "84652.16",
+        "tax_rate_percent": "18",
+        "cgst": "7618.69",
+        "sgst": "7618.69",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "Annual maintenance contract, AC units",
+        "hsn_sac": "9987",
+        "quantity": "5",
+        "unit": "NOS",
+        "rate": "4245.59",
+        "discount": "2122.80",
+        "taxable_value": "19105.15",
+        "tax_rate_percent": "18",
+        "cgst": "1719.46",
+        "sgst": "1719.46",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "cgst",
+    "sgst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

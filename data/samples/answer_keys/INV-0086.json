@@ -1,0 +1,95 @@
+{
+  "id": "INV-0086",
+  "file": "INV-0086.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 4,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Verma Hardware LLP",
+    "supplier_gstin": "03VPGFV8834E1ZP",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "INV/2627/0226",
+    "invoice_date": "2026-05-07",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "60611.60",
+    "cgst_total": "4630.63",
+    "sgst_total": "4330.83",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.06",
+    "invoice_total": "69573",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "284",
+        "unit": "KGS",
+        "rate": "52.78",
+        "discount": "0.00",
+        "taxable_value": "14989.52",
+        "tax_rate_percent": "5",
+        "cgst": "524.64",
+        "sgst": "224.84",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Laptop stand, aluminium",
+        "hsn_sac": "8473",
+        "quantity": "24",
+        "unit": "NOS",
+        "rate": "1900.92",
+        "discount": "0.00",
+        "taxable_value": "45622.08",
+        "tax_rate_percent": "18",
+        "cgst": "4105.99",
+        "sgst": "4105.99",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "CGST_SGST_UNEQUAL",
+      "field": "items[0].cgst",
+      "detail": "CGST and SGST on one line are not equal."
+    }
+  ],
+  "expected_findings": [
+    "CGST_SGST_UNEQUAL"
+  ],
+  "duplicate_of": null
+}

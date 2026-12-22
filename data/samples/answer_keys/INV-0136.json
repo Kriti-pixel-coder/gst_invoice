@@ -1,0 +1,81 @@
+{
+  "id": "INV-0136",
+  "file": "INV-0136.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 4,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Shah Hardware & Co.",
+    "supplier_gstin": "27TIZFS0711X1Z0",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27HSQCS2778V1ZO",
+    "invoice_number": "INV/2627/0171",
+    "invoice_date": "2026-10-20",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "13006.00",
+    "cgst_total": "1170.54",
+    "sgst_total": "1170.54",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.08",
+    "invoice_total": "15347",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Printer toner cartridge",
+        "hsn_sac": "8443",
+        "quantity": "7",
+        "unit": "NOS",
+        "rate": "1858.00",
+        "discount": "0.00",
+        "taxable_value": "13006.00",
+        "tax_rate_percent": "18",
+        "cgst": "1170.54",
+        "sgst": "1170.54",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "BUYER_GSTIN_MISMATCH",
+      "field": "buyer_gstin",
+      "detail": "Buyer GSTIN is valid but is not the client's own GSTIN."
+    }
+  ],
+  "expected_findings": [
+    "BUYER_GSTIN_MISMATCH"
+  ],
+  "duplicate_of": null
+}

@@ -1,0 +1,100 @@
+{
+  "id": "INV-0096",
+  "file": "INV-0096.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 4,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2026-27",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Shah Hardware & Co.",
+    "supplier_gstin": "27TIZFS0711X1Z0",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "INV/2627/0167",
+    "invoice_date": "2026-06-17",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "97579.87",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "16224.24",
+    "cess_total": "0.00",
+    "round_off": "-0.11",
+    "invoice_total": "113804",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Office chair, ergonomic",
+        "hsn_sac": "9401",
+        "quantity": "11",
+        "unit": "NOS",
+        "rate": "7933.73",
+        "discount": "0.00",
+        "taxable_value": "87271.03",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "15708.79"
+      },
+      {
+        "line_no": 2,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "12",
+        "unit": "REAM",
+        "rate": "319.96",
+        "discount": "0.00",
+        "taxable_value": "3839.52",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "191.98"
+      },
+      {
+        "line_no": 3,
+        "description": "Ball pens, box of 50",
+        "hsn_sac": "9608",
+        "quantity": "22",
+        "unit": "BOX",
+        "rate": "294.06",
+        "discount": "0.00",
+        "taxable_value": "6469.32",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "323.47"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

@@ -1,0 +1,82 @@
+{
+  "id": "INV-0003",
+  "file": "INV-0003.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Verma Packaging",
+    "supplier_gstin": "33UOEPV4339E1Z",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/25-26/290",
+    "invoice_date": "2025-04-12",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "15304.76",
+    "cgst_total": "382.62",
+    "sgst_total": "382.62",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.00",
+    "invoice_total": "16070",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "317",
+        "unit": "KGS",
+        "rate": "48.28",
+        "discount": "0.00",
+        "taxable_value": "15304.76",
+        "tax_rate_percent": "5",
+        "cgst": "382.62",
+        "sgst": "382.62",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "GSTIN_FORMAT",
+      "field": "supplier_gstin",
+      "detail": "Supplier GSTIN is printed with only 14 characters."
+    }
+  ],
+  "expected_findings": [
+    "GSTIN_FORMAT"
+  ],
+  "duplicate_of": null
+}

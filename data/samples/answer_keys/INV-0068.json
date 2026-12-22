@@ -1,0 +1,100 @@
+{
+  "id": "INV-0068",
+  "file": "INV-0068.pdf",
+  "file_kind": "scan_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2025-26",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Gupta Packaging & Co.",
+    "supplier_gstin": "06KRCFG2267E1ZI",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "B00119",
+    "invoice_date": "2026-01-19",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "39475.86",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "3827.38",
+    "cess_total": "0.00",
+    "round_off": "-0.24",
+    "invoice_total": "43303",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "147",
+        "unit": "KGS",
+        "rate": "52.94",
+        "discount": "0.00",
+        "taxable_value": "7782.18",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "389.11"
+      },
+      {
+        "line_no": 2,
+        "description": "Ball pens, box of 50",
+        "hsn_sac": "9608",
+        "quantity": "51",
+        "unit": "BOX",
+        "rate": "341.87",
+        "discount": "0.00",
+        "taxable_value": "17435.37",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "871.77"
+      },
+      {
+        "line_no": 3,
+        "description": "Printer toner cartridge",
+        "hsn_sac": "8443",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "4752.77",
+        "discount": "0.00",
+        "taxable_value": "14258.31",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "2566.50"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

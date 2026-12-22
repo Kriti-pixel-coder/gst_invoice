@@ -1,0 +1,75 @@
+{
+  "id": "INV-0060",
+  "file": "INV-0060.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 1,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Naidu IT Solutions Pvt Ltd",
+    "supplier_gstin": "33DEUCN2621Z1Z3",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "INV/2526/0199",
+    "invoice_date": "2025-12-10",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "16500.76",
+    "cgst_total": "412.52",
+    "sgst_total": "412.52",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.20",
+    "invoice_total": "17326",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "67",
+        "unit": "REAM",
+        "rate": "246.28",
+        "discount": "0.00",
+        "taxable_value": "16500.76",
+        "tax_rate_percent": "5",
+        "cgst": "412.52",
+        "sgst": "412.52",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "cgst",
+    "sgst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

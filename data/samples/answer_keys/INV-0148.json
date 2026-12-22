@@ -1,0 +1,86 @@
+{
+  "id": "INV-0148",
+  "file": "INV-0148.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Gupta Packaging & Co.",
+    "supplier_gstin": "06KRCFG2267E1ZI",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "B00102",
+    "invoice_date": "2026-11-30",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "26076.95",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "4130.81",
+    "cess_total": "0.00",
+    "round_off": "0.24",
+    "invoice_total": "30208",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "10",
+        "unit": "NOS",
+        "rate": "433.11",
+        "discount": "0.00",
+        "taxable_value": "4331.10",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "216.56"
+      },
+      {
+        "line_no": 2,
+        "description": "Printing and branding services",
+        "hsn_sac": "9989",
+        "quantity": "5",
+        "unit": "NOS",
+        "rate": "4349.17",
+        "discount": "0.00",
+        "taxable_value": "21745.85",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "3914.25"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

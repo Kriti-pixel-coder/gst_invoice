@@ -1,0 +1,101 @@
+{
+  "id": "INV-0030",
+  "file": "INV-0030.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 2,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Reddy Print Works LLP",
+    "supplier_gstin": "03VPRFR2705I1ZR",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "2526-0291",
+    "invoice_date": "2025-08-25",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "109430.71",
+    "cgst_total": "9496.82",
+    "sgst_total": "9496.82",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "-0.35",
+    "invoice_total": "128424",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Steel storage cabinet",
+        "hsn_sac": "9403",
+        "quantity": "6",
+        "unit": "NOS",
+        "rate": "17661.72",
+        "discount": "10597.03",
+        "taxable_value": "95373.29",
+        "tax_rate_percent": "18",
+        "cgst": "8583.60",
+        "sgst": "8583.60",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Printing and branding services",
+        "hsn_sac": "9989",
+        "quantity": "2",
+        "unit": "NOS",
+        "rate": "4321.46",
+        "discount": "0.00",
+        "taxable_value": "8642.92",
+        "tax_rate_percent": "18",
+        "cgst": "777.86",
+        "sgst": "777.86",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "130",
+        "unit": "KGS",
+        "rate": "41.65",
+        "discount": "0.00",
+        "taxable_value": "5414.50",
+        "tax_rate_percent": "5",
+        "cgst": "135.36",
+        "sgst": "135.36",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

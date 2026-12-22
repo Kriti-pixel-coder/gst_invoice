@@ -1,0 +1,88 @@
+{
+  "id": "INV-0126",
+  "file": "INV-0126.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Verma Packaging",
+    "supplier_gstin": "33UOEPV4339E1ZE",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/26-27/210",
+    "invoice_date": "2026-09-21",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "27933.18",
+    "cgst_total": "698.33",
+    "sgst_total": "698.33",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.16",
+    "invoice_total": "29330",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "338",
+        "unit": "KGS",
+        "rate": "30.05",
+        "discount": "0.00",
+        "taxable_value": "10156.90",
+        "tax_rate_percent": "5",
+        "cgst": "253.92",
+        "sgst": "253.92",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "A4 copier paper, 75 GSM",
+        "hsn_sac": "4802",
+        "quantity": "74",
+        "unit": "REAM",
+        "rate": "240.22",
+        "discount": "0.00",
+        "taxable_value": "17776.28",
+        "tax_rate_percent": "5",
+        "cgst": "444.41",
+        "sgst": "444.41",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

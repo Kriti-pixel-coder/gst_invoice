@@ -1,0 +1,73 @@
+{
+  "id": "INV-0062",
+  "file": "INV-0062.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 1,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Patel Office Supplies & Co.",
+    "supplier_gstin": "36UIFFP7239R1ZE",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "2526-0167",
+    "invoice_date": "2025-12-15",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "46909.53",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "8443.72",
+    "cess_total": "0.00",
+    "round_off": "-0.25",
+    "invoice_total": "55353",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Annual maintenance contract, AC units",
+        "hsn_sac": "9987",
+        "quantity": "5",
+        "unit": "NOS",
+        "rate": "10424.34",
+        "discount": "5212.17",
+        "taxable_value": "46909.53",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "8443.72"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "igst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

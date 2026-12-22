@@ -1,0 +1,73 @@
+{
+  "id": "INV-0005",
+  "file": "INV-0005.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Patel Paper Mart LLP",
+    "supplier_gstin": "27CHDFP6227I1ZO",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "INV/2526/0202",
+    "invoice_date": "2025-04-17",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "22156.48",
+    "cgst_total": "1994.08",
+    "sgst_total": "1994.08",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.36",
+    "invoice_total": "26145",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Laptop stand, aluminium",
+        "hsn_sac": "8473",
+        "quantity": "16",
+        "unit": "NOS",
+        "rate": "1384.78",
+        "discount": "0.00",
+        "taxable_value": "22156.48",
+        "tax_rate_percent": "18",
+        "cgst": "1994.08",
+        "sgst": "1994.08",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

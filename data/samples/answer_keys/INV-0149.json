@@ -1,0 +1,96 @@
+{
+  "id": "INV-0149",
+  "file": "INV-0149.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Verma Packaging",
+    "supplier_gstin": "33UOEPV4339E1ZE",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/26-27/209",
+    "invoice_date": "2026-12-23",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "33241.26",
+    "cgst_total": "2991.71",
+    "sgst_total": "2991.71",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.32",
+    "invoice_total": "39225",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Printing and branding services",
+        "hsn_sac": "9989",
+        "quantity": "4",
+        "unit": "NOS",
+        "rate": "7268.73",
+        "discount": "0.00",
+        "taxable_value": "29074.92",
+        "tax_rate_percent": "18",
+        "cgst": "2616.74",
+        "sgst": "2616.74",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Hydraulic hose assembly",
+        "hsn_sac": "4009",
+        "quantity": "6",
+        "unit": "NOS",
+        "rate": "694.39",
+        "discount": "0.00",
+        "taxable_value": "4166.34",
+        "tax_rate_percent": "18",
+        "cgst": "374.97",
+        "sgst": "374.97",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "INVOICE_DATE_FUTURE",
+      "field": "invoice_date",
+      "detail": "Invoice date is later than the date the invoice was received."
+    }
+  ],
+  "expected_findings": [
+    "INVOICE_DATE_FUTURE"
+  ],
+  "duplicate_of": null
+}

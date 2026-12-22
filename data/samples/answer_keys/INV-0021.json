@@ -1,0 +1,73 @@
+{
+  "id": "INV-0021",
+  "file": "INV-0021.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 2,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Reddy Print Works LLP",
+    "supplier_gstin": "03VPRFR2705I1ZR",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "2526-0294",
+    "invoice_date": "2025-07-09",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "33816.05",
+    "cgst_total": "3043.44",
+    "sgst_total": "3043.44",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.07",
+    "invoice_total": "39903",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Annual maintenance contract, AC units",
+        "hsn_sac": "9987",
+        "quantity": "5",
+        "unit": "NOS",
+        "rate": "6763.21",
+        "discount": "0.00",
+        "taxable_value": "33816.05",
+        "tax_rate_percent": "18",
+        "cgst": "3043.44",
+        "sgst": "3043.44",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

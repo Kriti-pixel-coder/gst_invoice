@@ -1,0 +1,100 @@
+{
+  "id": "INV-0014",
+  "file": "INV-0014.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Sharma Office Supplies LLP",
+    "supplier_gstin": "29TYCFS7461N1ZM",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "SI/25-26/127",
+    "invoice_date": "2025-05-20",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "37120.07",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "6278.12",
+    "cess_total": "0.00",
+    "round_off": "-0.19",
+    "invoice_total": "43398",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Annual maintenance contract, AC units",
+        "hsn_sac": "9987",
+        "quantity": "5",
+        "unit": "NOS",
+        "rate": "4955.42",
+        "discount": "0.00",
+        "taxable_value": "24777.10",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "4459.88"
+      },
+      {
+        "line_no": 2,
+        "description": "Ball bearing set 6204",
+        "hsn_sac": "8482",
+        "quantity": "12",
+        "unit": "SET",
+        "rate": "468.16",
+        "discount": "0.00",
+        "taxable_value": "5617.92",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "1011.23"
+      },
+      {
+        "line_no": 3,
+        "description": "Ball pens, box of 50",
+        "hsn_sac": "9608",
+        "quantity": "19",
+        "unit": "BOX",
+        "rate": "353.95",
+        "discount": "0.00",
+        "taxable_value": "6725.05",
+        "tax_rate_percent": "12",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "807.01"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

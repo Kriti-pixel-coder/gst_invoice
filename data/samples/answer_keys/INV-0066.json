@@ -1,0 +1,87 @@
+{
+  "id": "INV-0066",
+  "file": "INV-0066.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Nair Paper Mart & Co.",
+    "supplier_gstin": "33DJNFN2591O1Z2",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/25-26/270",
+    "invoice_date": "2026-01-09",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "5140.60",
+    "cgst_total": "215.07",
+    "sgst_total": "215.07",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.26",
+    "invoice_total": "5571",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Ball pens, box of 50",
+        "hsn_sac": "9608",
+        "quantity": "17",
+        "unit": "BOX",
+        "rate": "224.06",
+        "discount": "0.00",
+        "taxable_value": "3809.02",
+        "tax_rate_percent": "5",
+        "cgst": "95.23",
+        "sgst": "95.23",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "443.86",
+        "discount": "0.00",
+        "taxable_value": "1331.58",
+        "tax_rate_percent": "18",
+        "cgst": "119.84",
+        "sgst": "119.84",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

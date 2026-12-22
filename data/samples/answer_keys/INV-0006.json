@@ -1,0 +1,87 @@
+{
+  "id": "INV-0006",
+  "file": "INV-0006.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 2,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Mehta Logistics LLP",
+    "supplier_gstin": "33OMIFM9125H1Z6",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "SI/25-26/013",
+    "invoice_date": "2025-04-18",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "26359.67",
+    "cgst_total": "1896.09",
+    "sgst_total": "1896.09",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.15",
+    "invoice_total": "30152",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Office chair, ergonomic",
+        "hsn_sac": "9401",
+        "quantity": "4",
+        "unit": "NOS",
+        "rate": "2758.87",
+        "discount": "551.77",
+        "taxable_value": "10483.71",
+        "tax_rate_percent": "18",
+        "cgst": "943.53",
+        "sgst": "943.53",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "74",
+        "unit": "NOS",
+        "rate": "214.54",
+        "discount": "0.00",
+        "taxable_value": "15875.96",
+        "tax_rate_percent": "12",
+        "cgst": "952.56",
+        "sgst": "952.56",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

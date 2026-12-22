@@ -1,0 +1,100 @@
+{
+  "id": "INV-0026",
+  "file": "INV-0026.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 4,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Menon Office Supplies LLP",
+    "supplier_gstin": "08ZNZFM4065I1Z5",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "2526-0284",
+    "invoice_date": "2025-08-10",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "49221.28",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "8859.83",
+    "cess_total": "0.00",
+    "round_off": "-0.11",
+    "invoice_total": "58081",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Laptop stand, aluminium",
+        "hsn_sac": "8473",
+        "quantity": "15",
+        "unit": "NOS",
+        "rate": "1454.30",
+        "discount": "0.00",
+        "taxable_value": "21814.50",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "3926.61"
+      },
+      {
+        "line_no": 2,
+        "description": "Annual maintenance contract, AC units",
+        "hsn_sac": "9987",
+        "quantity": "1",
+        "unit": "NOS",
+        "rate": "7662.92",
+        "discount": "0.00",
+        "taxable_value": "7662.92",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "1379.33"
+      },
+      {
+        "line_no": 3,
+        "description": "Steel storage cabinet",
+        "hsn_sac": "9403",
+        "quantity": "2",
+        "unit": "NOS",
+        "rate": "9871.93",
+        "discount": "0.00",
+        "taxable_value": "19743.86",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "3553.89"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

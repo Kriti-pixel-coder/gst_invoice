@@ -1,0 +1,89 @@
+{
+  "id": "INV-0131",
+  "file": "INV-0131.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 1,
+  "client": {
+    "name": "Banerjee Stationers",
+    "gstin": "19ACBPB6618L1ZJ"
+  },
+  "financial_year": "2026-27",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Menon Electricals & Co.",
+    "supplier_gstin": "19HCOFM9016D1ZS",
+    "buyer_name": "Banerjee Stationers",
+    "buyer_gstin": "19ACBPB6618L1ZJ",
+    "invoice_number": "B00071",
+    "invoice_date": "2026-10-03",
+    "place_of_supply": "19",
+    "reverse_charge": "No",
+    "taxable_total": "32182.68",
+    "cgst_total": "1967.05",
+    "sgst_total": "1967.05",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.22",
+    "invoice_total": "36117",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "326",
+        "unit": "KGS",
+        "rate": "43.86",
+        "discount": "0.00",
+        "taxable_value": "14298.36",
+        "tax_rate_percent": "5",
+        "cgst": "357.46",
+        "sgst": "357.46",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Printer toner cartridge",
+        "hsn_sac": "8443",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "5961.44",
+        "discount": "0.00",
+        "taxable_value": "17884.32",
+        "tax_rate_percent": "18",
+        "cgst": "1609.59",
+        "sgst": "1609.59",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent",
+    "cgst",
+    "sgst"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

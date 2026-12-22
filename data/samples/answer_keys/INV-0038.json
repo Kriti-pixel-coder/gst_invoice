@@ -1,0 +1,74 @@
+{
+  "id": "INV-0038",
+  "file": "INV-0038.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 3,
+  "client": {
+    "name": "Iyer Electricals",
+    "gstin": "33ABIPI7732E1ZV"
+  },
+  "financial_year": "2025-26",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Pillai Packaging",
+    "supplier_gstin": "27OSIPP0106Y1ZL",
+    "buyer_name": "Iyer Electricals",
+    "buyer_gstin": "33ABIPI7732E1ZV",
+    "invoice_number": "INV/2526/0279",
+    "invoice_date": "2025-09-26",
+    "place_of_supply": "33",
+    "reverse_charge": "No",
+    "taxable_total": "18497.43",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "924.87",
+    "cess_total": "0.00",
+    "round_off": "-0.30",
+    "invoice_total": "19422",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "63",
+        "unit": "NOS",
+        "rate": "293.61",
+        "discount": "0.00",
+        "taxable_value": "18497.43",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "924.87"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}

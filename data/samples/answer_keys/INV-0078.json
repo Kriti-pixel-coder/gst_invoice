@@ -1,0 +1,81 @@
+{
+  "id": "INV-0078",
+  "file": "INV-0078.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2025-26",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Singh Industries LLP",
+    "supplier_gstin": "03TKPFS0319D1ZH",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "B00141",
+    "invoice_date": "2026-03-06",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "17753.19",
+    "cgst_total": "443.83",
+    "sgst_total": "443.83",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.15",
+    "invoice_total": "18641",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "273",
+        "unit": "KGS",
+        "rate": "65.03",
+        "discount": "0.00",
+        "taxable_value": "17753.19",
+        "tax_rate_percent": "5",
+        "cgst": "443.83",
+        "sgst": "443.83",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "DUPLICATE_INVOICE",
+      "field": "invoice_number",
+      "detail": "Same supplier GSTIN, invoice number and financial year as INV-0077."
+    }
+  ],
+  "expected_findings": [
+    "DUPLICATE_INVOICE"
+  ],
+  "duplicate_of": "INV-0077"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "INV-0004",
+  "file": "INV-0004.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 4,
+  "client": {
+    "name": "Kulkarni Traders",
+    "gstin": "27AKLPK4521M1ZU"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Shah Hardware & Co.",
+    "supplier_gstin": "27TIZFS0711X1Z0",
+    "buyer_name": "Kulkarni Traders",
+    "buyer_gstin": "27AKLPK4521M1ZU",
+    "invoice_number": "INV/2526/0196",
+    "invoice_date": "2025-04-17",
+    "place_of_supply": "27",
+    "reverse_charge": "No",
+    "taxable_total": "69099.43",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "11632.32",
+    "cess_total": "0.00",
+    "round_off": "0.25",
+    "invoice_total": "80732",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "LED tube light 20W",
+        "hsn_sac": "8539",
+        "quantity": "19",
+        "unit": "NOS",
+        "rate": "218.76",
+        "discount": "0.00",
+        "taxable_value": "4156.44",
+        "tax_rate_percent": "12",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "498.78"
+      },
+      {
+        "line_no": 2,
+        "description": "Annual maintenance contract, AC units",
+        "hsn_sac": "9987",
+        "quantity": "5",
+        "unit": "NOS",
+        "rate": "10511.86",
+        "discount": "0.00",
+        "taxable_value": "52559.30",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "9460.68"
+      },
+      {
+        "line_no": 3,
+        "description": "Courier and freight charges",
+        "hsn_sac": "9965",
+        "quantity": "3",
+        "unit": "NOS",
+        "rate": "1589.92",
+        "discount": "0.00",
+        "taxable_value": "4769.76",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "858.56"
+      },
+      {
+        "line_no": 4,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "90",
+        "unit": "KGS",
+        "rate": "47.54",
+        "discount": "0.00",
+        "taxable_value": "4278.60",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "213.94"
+      },
+      {
+        "line_no": 5,
+        "description": "Packing cartons, 5-ply",
+        "hsn_sac": "4819",
+        "quantity": "154",
+        "unit": "NOS",
+        "rate": "22.10",
+        "discount": "68.07",
+        "taxable_value": "3335.33",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "600.36"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "TAX_SPLIT_WRONG",
+      "field": "igst_total",
+      "detail": "IGST is charged although supplier and place of supply are in the same state."
+    }
+  ],
+  "expected_findings": [
+    "TAX_SPLIT_WRONG"
+  ],
+  "duplicate_of": null
+}

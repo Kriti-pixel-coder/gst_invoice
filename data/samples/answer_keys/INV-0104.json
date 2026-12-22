@@ -1,0 +1,138 @@
+{
+  "id": "INV-0104",
+  "file": "INV-0104.jpg",
+  "file_kind": "photo_jpg",
+  "layout_template": 3,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2026-27",
+  "split": "holdout",
+  "fields": {
+    "supplier_name": "Gupta Auto Spares LLP",
+    "supplier_gstin": "32AVGFG6528K1ZW",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "2627-0046",
+    "invoice_date": "2026-07-10",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "164577.04",
+    "cgst_total": "0.00",
+    "sgst_total": "0.00",
+    "igst_total": "28604.80",
+    "cess_total": "0.00",
+    "round_off": "0.16",
+    "invoice_total": "193182",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Printer toner cartridge",
+        "hsn_sac": "8443",
+        "quantity": "2",
+        "unit": "NOS",
+        "rate": "5235.38",
+        "discount": "0.00",
+        "taxable_value": "10470.76",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "1884.74"
+      },
+      {
+        "line_no": 2,
+        "description": "Wireless keyboard and mouse",
+        "hsn_sac": "8471",
+        "quantity": "23",
+        "unit": "SET",
+        "rate": "2503.76",
+        "discount": "0.00",
+        "taxable_value": "57586.48",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "10365.57"
+      },
+      {
+        "line_no": 3,
+        "description": "Office chair, ergonomic",
+        "hsn_sac": "9401",
+        "quantity": "13",
+        "unit": "NOS",
+        "rate": "5973.76",
+        "discount": "3882.94",
+        "taxable_value": "73775.94",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "13279.67"
+      },
+      {
+        "line_no": 4,
+        "description": "Annual maintenance contract, AC units",
+        "hsn_sac": "9987",
+        "quantity": "2",
+        "unit": "NOS",
+        "rate": "7452.43",
+        "discount": "0.00",
+        "taxable_value": "14904.86",
+        "tax_rate_percent": "18",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "2682.87"
+      },
+      {
+        "line_no": 5,
+        "description": "Cotton waste cloth",
+        "hsn_sac": "6310",
+        "quantity": "195",
+        "unit": "KGS",
+        "rate": "40.20",
+        "discount": "0.00",
+        "taxable_value": "7839.00",
+        "tax_rate_percent": "5",
+        "cgst": "0.00",
+        "sgst": "0.00",
+        "igst": "391.95"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total",
+    "igst_total"
+  ],
+  "planted_errors": [
+    {
+      "rule_id": "GSTIN_CHECKSUM",
+      "field": "supplier_gstin",
+      "detail": "Last character of the supplier GSTIN is wrong."
+    }
+  ],
+  "expected_findings": [
+    "GSTIN_CHECKSUM"
+  ],
+  "duplicate_of": null
+}

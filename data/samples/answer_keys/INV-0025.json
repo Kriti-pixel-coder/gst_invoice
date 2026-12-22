@@ -1,0 +1,101 @@
+{
+  "id": "INV-0025",
+  "file": "INV-0025.pdf",
+  "file_kind": "text_pdf",
+  "layout_template": 2,
+  "client": {
+    "name": "Gill Auto Components",
+    "gstin": "03AAGFG3390Q1Z2"
+  },
+  "financial_year": "2025-26",
+  "split": "dev",
+  "fields": {
+    "supplier_name": "Bose Logistics",
+    "supplier_gstin": "03HHCPB5539A1ZZ",
+    "buyer_name": "Gill Auto Components",
+    "buyer_gstin": "03AAGFG3390Q1Z2",
+    "invoice_number": "INV/2526/0255",
+    "invoice_date": "2025-07-30",
+    "place_of_supply": "03",
+    "reverse_charge": "No",
+    "taxable_total": "90919.18",
+    "cgst_total": "8182.72",
+    "sgst_total": "8182.72",
+    "igst_total": "0.00",
+    "cess_total": "0.00",
+    "round_off": "0.38",
+    "invoice_total": "107285",
+    "items": [
+      {
+        "line_no": 1,
+        "description": "Office chair, ergonomic",
+        "hsn_sac": "9401",
+        "quantity": "7",
+        "unit": "NOS",
+        "rate": "4267.87",
+        "discount": "2987.51",
+        "taxable_value": "26887.58",
+        "tax_rate_percent": "18",
+        "cgst": "2419.88",
+        "sgst": "2419.88",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 2,
+        "description": "Laptop stand, aluminium",
+        "hsn_sac": "8473",
+        "quantity": "20",
+        "unit": "NOS",
+        "rate": "1641.30",
+        "discount": "0.00",
+        "taxable_value": "32826.00",
+        "tax_rate_percent": "18",
+        "cgst": "2954.34",
+        "sgst": "2954.34",
+        "igst": "0.00"
+      },
+      {
+        "line_no": 3,
+        "description": "Annual maintenance contract, AC units",
+        "hsn_sac": "9987",
+        "quantity": "5",
+        "unit": "NOS",
+        "rate": "6241.12",
+        "discount": "0.00",
+        "taxable_value": "31205.60",
+        "tax_rate_percent": "18",
+        "cgst": "2808.50",
+        "sgst": "2808.50",
+        "igst": "0.00"
+      }
+    ]
+  },
+  "item_fields_printed": [
+    "description",
+    "hsn_sac",
+    "quantity",
+    "unit",
+    "rate",
+    "discount",
+    "taxable_value",
+    "tax_rate_percent"
+  ],
+  "total_fields_printed": [
+    "invoice_number",
+    "invoice_date",
+    "supplier_name",
+    "supplier_gstin",
+    "buyer_name",
+    "buyer_gstin",
+    "place_of_supply",
+    "reverse_charge",
+    "taxable_total",
+    "round_off",
+    "invoice_total",
+    "cgst_total",
+    "sgst_total"
+  ],
+  "planted_errors": [],
+  "expected_findings": [],
+  "duplicate_of": null
+}
